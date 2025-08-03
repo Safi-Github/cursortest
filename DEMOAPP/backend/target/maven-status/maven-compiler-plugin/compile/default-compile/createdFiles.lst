@@ -1,0 +1,16 @@
+com\demoapp\model\User.class
+com\demoapp\config\JwtUtil.class
+com\demoapp\service\StudentService.class
+com\demoapp\controller\StudentController.class
+com\demoapp\dto\LoginResponse.class
+com\demoapp\dto\LoginRequest.class
+com\demoapp\config\SecurityConfig.class
+com\demoapp\dto\ApiResponse.class
+com\demoapp\model\Student.class
+com\demoapp\repository\StudentRepository.class
+com\demoapp\config\DataInitializer.class
+com\demoapp\repository\UserRepository.class
+com\demoapp\config\JwtAuthenticationFilter.class
+com\demoapp\controller\AuthController.class
+com\demoapp\service\CustomUserDetailsService.class
+com\demoapp\StudentInfoBackendApplication.class
